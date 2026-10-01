@@ -2,10 +2,6 @@ Welcome to the Open Data Workshop wiki!
 
 This wiki is used to store notes and TODO for the ODW.
 
-# Lessons learned
-
-  - [[Lessons learned during the 2024 ODW]]
-
 # History of the repository
 
 Traditionally, there was a different repository for each occurrence of the ODW (i.e. one repository per year).
